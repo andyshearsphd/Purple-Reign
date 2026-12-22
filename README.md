@@ -40,7 +40,7 @@ Chasing the Greaves limo down Walnut Street in a Pontiac Fiero
 - Up and Down: change lanes
 - Space: punch it (a short burst of speed)
 
-**Phone (landscape):** put your left thumb anywhere on the left half of the screen for a floating joystick, and use the round JUMP, ATTACK, BLOCK and SWAP buttons on the right. The pause button is in the top left corner. For full screen with no browser bars, use Add to Home Screen.
+**Phone (landscape):** put your left thumb anywhere on the left half of the screen for a floating joystick, and use the round JUMP, ATTACK, BLOCK and SWAP buttons on the right. The pause button is in the top left corner. The picture fills the whole screen, with the rooms next door dimmed at the sides. The game pauses itself when you switch apps or lock the phone. For full screen with no browser bars, use Add to Home Screen; the game shows you how the first few times.
 
 ## Features
 
@@ -55,6 +55,6 @@ Chasing the Greaves limo down Walnut Street in a Pontiac Fiero
 
 ## Notes
 
-The whole game is in one HTML file with no dependencies. Graphics and music are generated in code. A web app manifest, home screen icons and the Anton font (SIL Open Font License) sit next to it for phones.
+The whole game is in one HTML file with no dependencies. Graphics and music are generated in code. A web app manifest, home screen icons, the Add to Home Screen card (install.js) and the Anton font (SIL Open Font License) sit next to it for phones. The version number is in the bottom right corner of the title screen.
 
 Thurston Greaves, Buck Dimsdale and The Muncie Morning Hoot are fictional.
